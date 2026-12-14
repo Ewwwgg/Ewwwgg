@@ -82,8 +82,7 @@ class Developer:
 
 </div>
 
----
-
+  
 ---
 
 ## 📫 Contact
