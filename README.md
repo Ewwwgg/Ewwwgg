@@ -84,20 +84,6 @@ class Developer:
 
 ---
 
-## 🔥 Mindset
-
-<div align="center">
-
-### *"Don't stop when you're tired. Stop when you're done."*
-
-**— D.G.**
-
-<br/>
-
-## STAY HARD. 💪
-
-</div>
-
 ---
 
 ## 📫 Contact
